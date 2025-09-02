@@ -1,1 +1,1 @@
-print("Acá empieza mi primer archivo en Python del Proyecto de GitHub")
+print("Acá empieza mi primer archivo en Python del Proyecto de E-commerce")
